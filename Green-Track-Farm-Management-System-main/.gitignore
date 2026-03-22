@@ -1,0 +1,16 @@
+# Ignore PHPMailer directory
+PHPMailer/
+
+# Ignore .env file
+.env
+
+# Ignore system files
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Ignore IDE and editor files
+.vscode/
+.idea/
+*.log
